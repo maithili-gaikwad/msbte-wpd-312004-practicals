@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 10 - HTML Web Page Links</title>
+</head>
+<body style="font-family: Arial, sans-serif; padding: 20px; line-height: 1.6;">
+    <h1 id="top">HTML Internal and Same-Site Hyperlinks</h1>
+    <hr>
+
+    <h2>Navigation Menu</h2>
+    <ul>
+        <li><a href="about.html">1. Go to a different web page of the same site (About Page)</a></li>
+        <li><a href="#section-css">2. Jump to a different location on this same web page (CSS Section)</a></li>
+        <li><a href="about.html#contact">3. Jump to a specific location on a different page (Contact Section on About Page)</a></li>
+    </ul>
+
+    <hr>
+
+    <h2 id="section-html">Unit 1: HTML Fundamentals</h2>
+    <p>HTML provides the semantic structure for all web documents. Using headings, paragraphs, lists, links, tables, and forms, developers describe the meaning and organization of page content cleanly.</p>
+    <p>Hyperlinks connect documents together across the web as well as between sections inside a single document using anchor IDs.</p>
+
+    <div style="height: 360px; background-color: #f4f6f9; padding: 16px; border: 1px solid #d0d7de; margin: 20px 0;">
+        <h3>Unit 2: Links and Navigation</h3>
+        <p>Relative links point to files within the same website directory, while fragment identifiers prefixed with # jump directly to an element with a matching id attribute.</p>
+    </div>
+
+    <h2 id="section-css">Unit 5: Cascading Style Sheets (Target Section on Same Page)</h2>
+    <p>You jumped directly to this section on the same web page using an internal anchor link (#section-css).</p>
+    <p><a href="#top">Back to Top</a> | <a href="about.html#contact">Go to Contact Section on About Page</a></p>
+</body>
+</html>
