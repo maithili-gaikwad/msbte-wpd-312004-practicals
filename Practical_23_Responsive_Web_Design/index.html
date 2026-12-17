@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 23 - Responsive Web Design Template</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Responsive Web Design (RWD) Template</h1>
+        <p>Fluid Flexbox Layout with CSS Media Queries</p>
+    </header>
+
+    <nav>
+        <a href="#overview">Home</a>
+        <a href="#features">Features</a>
+        <a href="#sidebar">Quick Links</a>
+        <a href="#footer">Contact</a>
+    </nav>
+
+    <div class="container">
+        <main class="main-content" id="overview">
+            <h2>Main Content Area</h2>
+            <p>This responsive template adapts cleanly across desktops, tablets, and smartphones. On wider screens, the main content and sidebar sit side by side using CSS Flexbox. On viewports 768px or narrower, media queries stack the sidebar below the main content automatically.</p>
+
+            <div class="card-row" id="features">
+                <div class="feature-card">
+                    <h3>Viewport Meta</h3>
+                    <p>Sets page width equal to the device width for accurate mobile scaling.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>CSS Flexbox</h3>
+                    <p>Replaces legacy HTML frames with flexible rows and columns.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Media Queries</h3>
+                    <p>Adjusts navigation and layout breakpoints dynamically for smaller screens.</p>
+                </div>
+            </div>
+        </main>
+
+        <aside class="sidebar" id="sidebar">
+            <h2>Sidebar</h2>
+            <p>Resize your browser window below 768px to see this sidebar move below the main content.</p>
+            <ul>
+                <li>Fluid Grids</li>
+                <li>Flexible Images</li>
+                <li>Responsive Typography</li>
+                <li>Mobile-Friendly Navigation</li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer id="footer">
+        <p>&copy; 2026 MSBTE Web Page Designing (312004) — Practical 23</p>
+    </footer>
+</body>
+</html>
