@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 22 - Inline, Internal, and External CSS</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .internal-card {
+            background-color: #fefce8;
+            border-left: 6px solid #ca8a04;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 18px;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+        }
+        .internal-card h2 {
+            color: #854d0e;
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="main-title">Demonstration of Inline, Internal, and External CSS</h1>
+
+    <section class="external-card">
+        <h2>1. External CSS (styles.css)</h2>
+        <p>This card and the page background gradient are styled via an external stylesheet linked with the &lt;link&gt; tag. External CSS keeps styles reusable across multiple web pages.</p>
+    </section>
+
+    <section class="internal-card">
+        <h2>2. Internal CSS (&lt;style&gt; in &lt;head&gt;)</h2>
+        <p>This card uses rules written inside a &lt;style&gt; block in the HTML &lt;head&gt; section, applying class selectors specifically to this document.</p>
+    </section>
+
+    <section style="background-color: #ecfdf5; border-left: 6px solid #059669; border-radius: 10px; padding: 20px; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);">
+        <h2 style="color: #065f46; margin-top: 0;">3. Inline CSS (style Attribute)</h2>
+        <p style="color: #064e3b; font-weight: 500;">This card is styled directly inside its HTML elements using the inline style attribute, which has the highest specificity among the three methods.</p>
+    </section>
+</body>
+</html>
