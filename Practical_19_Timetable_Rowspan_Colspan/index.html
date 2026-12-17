@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 19 - First Year Timetable</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 95%;
+            margin: 0 auto;
+            text-align: center;
+        }
+        th, td {
+            border: 1px solid #334155;
+            padding: 10px 8px;
+        }
+        th {
+            background-color: #1e3a5f;
+            color: #ffffff;
+        }
+        .recess {
+            background-color: #fef3c7;
+            font-weight: bold;
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+            letter-spacing: 4px;
+        }
+        .lab {
+            background-color: #dbeafe;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1 align="center">First Year Diploma (Semester 2) — Class Timetable</h1>
+    <table>
+        <tr>
+            <th colspan="8">Department of Computer Engineering (K-Scheme)</th>
+        </tr>
+        <tr>
+            <th>Day / Time</th>
+            <th>09:00 - 10:00</th>
+            <th>10:00 - 11:00</th>
+            <th>11:00 - 12:00</th>
+            <th>12:00 - 12:30</th>
+            <th>12:30 - 01:30</th>
+            <th>01:30 - 02:30</th>
+            <th>02:30 - 03:30</th>
+        </tr>
+        <tr>
+            <th>Monday</th>
+            <td>AMS</td>
+            <td>PIC</td>
+            <td>BEE</td>
+            <td rowspan="5" class="recess">RECESS</td>
+            <td colspan="2" class="lab">WPD Practical (Lab 1)</td>
+            <td>PCO</td>
+        </tr>
+        <tr>
+            <th>Tuesday</th>
+            <td>PIC</td>
+            <td>WPD</td>
+            <td>AMS</td>
+            <td colspan="2" class="lab">PIC Practical (Lab 2)</td>
+            <td>BLP</td>
+        </tr>
+        <tr>
+            <th>Wednesday</th>
+            <td>BEE</td>
+            <td colspan="2" class="lab">WPD Practical (Lab 1)</td>
+            <td>PIC</td>
+            <td>AMS</td>
+            <td>Tutorial</td>
+        </tr>
+        <tr>
+            <th>Thursday</th>
+            <td>WPD</td>
+            <td>AMS</td>
+            <td>PIC</td>
+            <td colspan="2" class="lab">BEE Practical (Lab 3)</td>
+            <td>Library</td>
+        </tr>
+        <tr>
+            <th>Friday</th>
+            <td>PIC</td>
+            <td>BEE</td>
+            <td>AMS</td>
+            <td colspan="2" class="lab">PIC Practical (Lab 2)</td>
+            <td>Sports</td>
+        </tr>
+    </table>
+</body>
+</html>
