@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 13 - Link Colors in Web Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 24px;
+            line-height: 1.8;
+        }
+        a.styled-link:link {
+            color: #0b6e4f;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a.styled-link:visited {
+            color: #6b21a8;
+        }
+        a.styled-link:hover {
+            color: #dc2626;
+            text-decoration: underline;
+        }
+        a.styled-link:active {
+            color: #d97706;
+        }
+    </style>
+</head>
+<body link="blue" alink="red" vlink="purple">
+    <h1>Changing Colors of Links on a Web Page</h1>
+    <hr>
+
+    <h2>1. Using BODY Attributes (link, vlink, alink)</h2>
+    <ul>
+        <li><a href="https://msbte.ac.in/" target="_blank" rel="noopener noreferrer">MSBTE Website (Unvisited: Blue, Visited: Purple, Active: Red)</a></li>
+        <li><a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">W3Schools Portal</a></li>
+    </ul>
+
+    <hr>
+
+    <h2>2. Using CSS Link Pseudo-Classes (:link, :visited, :hover, :active)</h2>
+    <ul>
+        <li><a class="styled-link" href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN Web Docs (Green unvisited, Purple visited, Red hover, Orange active)</a></li>
+        <li><a class="styled-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+    </ul>
+</body>
+</html>
