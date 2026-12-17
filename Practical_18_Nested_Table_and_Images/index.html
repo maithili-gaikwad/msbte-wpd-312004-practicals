@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 18 - Nested Table and Images in Table</title>
+</head>
+<body style="font-family: Arial, sans-serif; padding: 24px;">
+    <h1 align="center">Nested Table with Images Inside Table Cells</h1>
+    <table border="2" cellpadding="10" cellspacing="0" width="85%" align="center">
+        <tr bgcolor="#1e3a5f" style="color: #ffffff;">
+            <th>Category</th>
+            <th>Preview Image</th>
+            <th>Item Specifications (Nested Table)</th>
+        </tr>
+        <tr>
+            <td align="center"><b>Computer Lab Equipment</b></td>
+            <td align="center">
+                <img src="laptop.svg" alt="Laptop illustration" width="120" height="80">
+            </td>
+            <td>
+                <table border="1" cellpadding="6" cellspacing="0" width="100%" bgcolor="#f8fafc">
+                    <tr bgcolor="#dbeafe">
+                        <th>Model</th>
+                        <th>RAM</th>
+                        <th>Storage</th>
+                    </tr>
+                    <tr>
+                        <td>Lab Workstation A1</td>
+                        <td>16 GB</td>
+                        <td>512 GB SSD</td>
+                    </tr>
+                    <tr>
+                        <td>Student Laptop S2</td>
+                        <td>8 GB</td>
+                        <td>256 GB SSD</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td align="center"><b>Reference Books</b></td>
+            <td align="center">
+                <img src="book.svg" alt="Books illustration" width="120" height="80">
+            </td>
+            <td>
+                <table border="1" cellpadding="6" cellspacing="0" width="100%" bgcolor="#f8fafc">
+                    <tr bgcolor="#d1fae5">
+                        <th>Title</th>
+                        <th>Author</th>
+                        <th>Course</th>
+                    </tr>
+                    <tr>
+                        <td>HTML and CSS Complete Reference</td>
+                        <td>Thomas Powell</td>
+                        <td>WPD (312004)</td>
+                    </tr>
+                    <tr>
+                        <td>Programming in ANSI C</td>
+                        <td>E. Balagurusamy</td>
+                        <td>PIC (312303)</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
