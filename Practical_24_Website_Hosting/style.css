@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f8fafc;
+    color: #0f172a;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(120deg, #0f172a, #1d4ed8);
+    color: #ffffff;
+    text-align: center;
+    padding: 48px 20px;
+}
+
+main {
+    max-width: 900px;
+    margin: 28px auto;
+    padding: 0 18px;
+}
+
+.step-card {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 16px;
+}
+
+.step-card h2 {
+    color: #1d4ed8;
+    margin-top: 0;
+}
+
+code {
+    background-color: #e2e8f0;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #475569;
+    border-top: 1px solid #e2e8f0;
+}
