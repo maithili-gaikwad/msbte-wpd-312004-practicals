@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="140" viewBox="0 0 220 140">
+  <rect width="220" height="140" rx="12" fill="#2c5282"/>
+  <rect x="45" y="45" width="130" height="75" fill="#e2e8f0"/>
+  <polygon points="35,45 110,15 185,45" fill="#ed8936"/>
+  <rect x="95" y="80" width="30" height="40" fill="#4a5568"/>
+  <text x="110" y="135" text-anchor="middle" fill="#ffffff" font-family="Arial" font-size="13" font-weight="bold">Campus Building</text>
+</svg>

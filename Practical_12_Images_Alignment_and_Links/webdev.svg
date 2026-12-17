@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="140" viewBox="0 0 220 140">
+  <rect width="220" height="140" rx="12" fill="#553c9a"/>
+  <rect x="35" y="30" width="150" height="80" rx="8" fill="#1a202c"/>
+  <text x="110" y="76" text-anchor="middle" fill="#63b3ed" font-family="monospace" font-size="22" font-weight="bold">&lt;HTML5/&gt;</text>
+  <text x="110" y="128" text-anchor="middle" fill="#ffffff" font-family="Arial" font-size="13">Web Development</text>
+</svg>

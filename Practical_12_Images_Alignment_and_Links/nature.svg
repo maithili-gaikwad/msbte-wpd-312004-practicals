@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="140" viewBox="0 0 220 140">
+  <rect width="220" height="140" rx="12" fill="#2b6cb0"/>
+  <circle cx="65" cy="52" r="22" fill="#fbd38d"/>
+  <polygon points="20,125 90,55 150,125" fill="#48bb78"/>
+  <polygon points="100,125 160,65 205,125" fill="#2f855a"/>
+  <text x="110" y="24" text-anchor="middle" fill="#ffffff" font-family="Arial" font-size="14" font-weight="bold">Nature Photo</text>
+</svg>
