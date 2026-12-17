@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="160" viewBox="0 0 260 160">
+  <rect width="260" height="160" rx="14" fill="#1e3a5f"/>
+  <circle cx="130" cy="68" r="34" fill="#f6ad55"/>
+  <polygon points="30,145 110,75 185,145" fill="#38a169"/>
+  <polygon points="120,145 185,88 235,145" fill="#2f855a"/>
+  <text x="130" y="26" text-anchor="middle" fill="#ffffff" font-family="Arial" font-size="15" font-weight="bold">Foreground Image</text>
+</svg>
