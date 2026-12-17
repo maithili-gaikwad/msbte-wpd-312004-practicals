@@ -1,0 +1,19 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Frameset//EN" "http://www.w3.org/TR/html4/frameset.dtd">
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Practical 20 - HTML Frameset</title>
+</head>
+<frameset rows="18%, 82%">
+    <frame src="header.html" name="headerFrame" scrolling="no" noresize="noresize">
+    <frameset cols="22%, 78%">
+        <frame src="menu.html" name="menuFrame">
+        <frame src="home.html" name="contentFrame">
+    </frameset>
+    <noframes>
+        <body>
+            <p>Your browser does not support framesets. Please view index.html instead.</p>
+        </body>
+    </noframes>
+</frameset>
+</html>
