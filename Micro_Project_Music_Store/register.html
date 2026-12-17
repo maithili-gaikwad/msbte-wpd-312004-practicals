@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - RhythmWave Music Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a class="brand" href="index.html">RhythmWave Music Store</a>
+        <nav>
+            <a href="index.html#genre">Genre</a>
+            <a href="index.html#year">Year</a>
+            <a href="index.html#singer">Singer</a>
+            <a href="index.html#album">Album</a>
+            <a href="index.html">Back to Store</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="form-box">
+            <h1 style="color: #c084fc; margin-bottom: 18px;">Music Store Member Registration</h1>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Create a password" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="fav-genre">Favorite Music Genre</label>
+                    <select id="fav-genre" name="fav-genre">
+                        <option value="classical">Classical Fusion</option>
+                        <option value="pop">Pop</option>
+                        <option value="indie">Acoustic Indie</option>
+                        <option value="soundtrack">Soundtrack</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Subscription Plan</label>
+                    <label style="font-weight: normal;"><input type="radio" name="plan" value="free" checked> Free Listener</label>
+                    <label style="font-weight: normal; margin-left: 14px;"><input type="radio" name="plan" value="premium"> Premium Member</label>
+                </div>
+
+                <div class="form-group">
+                    <label style="font-weight: normal;"><input type="checkbox" name="newsletter" checked> Receive weekly new album releases via email</label>
+                </div>
+
+                <button type="submit" class="btn-primary">Create Account</button>
+                <button type="reset" class="btn-secondary">Reset</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 RhythmWave Music Store | <a href="index.html" style="color: #c084fc;">Return to Home</a></p>
+    </footer>
+</body>
+</html>
